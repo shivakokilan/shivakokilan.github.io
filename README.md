@@ -6,9 +6,9 @@
 ---
 
 ### 📄 Quick Access Documents
-* **Curriculum Vitae (PDF):** [View / Download CV.pdf](https://github.io)
-* **Cover Letter:** [Read Cover Letter](https://github.io)
-* **Interactive Portfolio:** [shivakokilan.github.io](https://github.io)
+* **Curriculum Vitae (PDF):** [View / Download CV.pdf](https://shivakokilan.github.io/Sivagnanam_Kokilan_MultiCloud_AWS_Azure_CV-v2.pdf)
+* **Cover Letter:** [Read Cover Letter](https://shivakokilan.github.io/cover-letter.html)
+* **Interactive Portfolio:** [shivakokilan.github.io](https://shivakokilan.github.io)
 
 ---
 
