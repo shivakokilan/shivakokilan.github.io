@@ -29,4 +29,4 @@ Senior Multi-Cloud Engineer and Infrastructure Lead with extensive enterprise IT
 > *Personal phone numbers and email addresses are omitted on public repositories to prevent spam.*
 
 Connect or message via LinkedIn:  
-🔗 **[https://linkedin.com](https://linkedin.com)**
+🔗 **[linkedin.com/in/sivagnanamk](https://linkedin.com/in/sivagnanamk)**
