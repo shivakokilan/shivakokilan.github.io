@@ -1,101 +1,77 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sivagnanam Kokilan — Senior AWS Cloud Engineer and Cloud & Hybrid Infrastructure Lead.">
-  <title>Sivagnanam Kokilan | Senior AWS Cloud Engineer</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sivagnanam Kokilan | Senior Multi-Cloud Engineer (AWS & Azure)</title>
+  <style>
+    :root {
+      --primary-navy: #1b365d;
+      --accent-blue: #2b547e;
+      --text-dark: #222222;
+      --text-muted: #555555;
+      --border-light: #d0d7de;
+      --bg-page: #f4f6f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Calibri, Arial, Helvetica, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      line-height: 1.48;
+      font-size: 14.5px;
+      padding: 24px 12px;
+    }
+    .cv-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px 46px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      border-radius: 4px;
+    }
+    header { text-align: center; border-bottom: 2px solid var(--primary-navy); padding-bottom: 14px; margin-bottom: 18px; }
+    h1 { font-size: 26px; color: var(--primary-navy); letter-spacing: 0.8px; font-weight: 700; margin-bottom: 4px; }
+    .headline { font-size: 15px; font-weight: 700; color: var(--accent-blue); margin-bottom: 6px; }
+    .contact-info { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .contact-info a { color: var(--primary-navy); text-decoration: none; font-weight: 600; }
+    section { margin-bottom: 18px; }
+    h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary-navy); border-bottom: 1px solid var(--border-light); padding-bottom: 3px; margin-bottom: 10px; font-weight: 700; }
+    p { margin-bottom: 8px; text-align: justify; }
+    ul { padding-left: 18px; }
+    li { margin-bottom: 5px; }
+    .job-block { margin-bottom: 14px; }
+    .job-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: 4px; }
+    .job-title { font-weight: 700; font-size: 14.5px; color: #111111; }
+    .job-date { font-style: italic; font-size: 13px; color: var(--text-muted); }
+    .print-bar { max-width: 850px; margin: 0 auto 12px auto; text-align: right; }
+    .print-btn { background: var(--primary-navy); color: #ffffff; border: none; padding: 8px 16px; font-size: 13px; font-weight: 600; border-radius: 4px; cursor: pointer; }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .print-bar { display: none; }
+      .cv-container { box-shadow: none; padding: 15px 20px; max-width: 100%; }
+    }
+  </style>
 </head>
 <body>
-  <main class="resume">
+  <div class="print-bar">
+    <button class="print-btn" onclick="window.print()">Download / Print PDF</button>
+  </div>
+  <div class="cv-container">
     <header>
       <h1>SIVAGNANAM KOKILAN</h1>
-      <p class="headline">Senior AWS Cloud Engineer | Cloud &amp; Hybrid Infrastructure Lead</p>
-      <p>Chennai, India | Open to UAE, Saudi Arabia and Qatar relocation | Ready to relocate / Immediate joiner</p>
-      <p>
-        Contact Details: Available upon request / via LinkedIn
-      </p>
-      <p>
-        LinkedIn: <a href="https://www.linkedin.com/in/sivagnanamk">linkedin.com/in/sivagnanamk</a> |
-        GitHub: <a href="https://github.com/shivakokilan">github.com/shivakokilan</a>
-      </p>
+      <div class="headline">Senior Multi-Cloud Engineer (AWS &amp; Azure) | Cloud &amp; Hybrid Infrastructure Lead</div>
+      <div class="contact-info">
+        Phone: +91 9791189038 | Email: <a href="mailto:shivakokilan@gmail.com">shivakokilan@gmail.com</a> |
+        LinkedIn: <a href="https://linkedin.com" target="_blank">https://linkedin.com</a> |
+        GitHub: <a href="https://github.com" target="_blank">https://github.com</a><br />
+        Location: Chennai, India (Open to Immediate GCC Relocation)
+      </div>
     </header>
-
-    <section aria-labelledby="summary">
-      <h2 id="summary">PROFESSIONAL SUMMARY</h2>
-      <p>Results-driven Senior AWS Cloud Engineer and Infrastructure Lead with 20+ years of enterprise IT experience, including 10 years managing mission-critical environments across the GCC (Qatar). Proven track record in architecting, migrating, and securing scalable, cost-optimized AWS hybrid cloud infrastructures. Experienced in Infrastructure as Code (Terraform, CloudFormation), CI/CD automation, enterprise networking (SD-WAN, VPN, Firewalls), and ITIL governance. The resume records cloud cost reductions of 35%+ and zero-downtime operations for multi-site organizations.</p>
+    <section>
+      <h2>Professional Summary</h2>
+      <p>Experienced Senior Multi-Cloud Engineer and Infrastructure Lead specializing in AWS and Microsoft Azure architectures, infrastructure-as-code (Terraform, Bicep), and enterprise cloud migrations.</p>
     </section>
-
-    <section aria-labelledby="skills">
-      <h2 id="skills">CORE COMPETENCIES</h2>
-      <h3>Cloud Architecture and AWS Services</h3>
-      <p>AWS Control Tower, Landing Zone, EC2, S3, RDS, FSx, VPC, Transit Gateway, Direct Connect, Lambda, IAM Identity Center, Route 53, CloudFront, CloudWatch, AWS Well-Architected Framework, Hybrid Cloud Migration, Disaster Recovery (DR).</p>
-      <h3>DevOps and Automation</h3>
-      <p>Terraform, AWS CloudFormation, CI/CD, Jenkins, GitHub Actions, GitLab CI, Docker, Kubernetes, Ansible, Python Scripting, AWS CLI.</p>
-      <h3>Cloud Security and Enterprise Networking</h3>
-      <p>IAM, AWS KMS, Secrets Manager, AWS WAF, AWS Config, CloudTrail, Zero Trust Architecture, Sophos and SonicWall Next-Generation Firewalls, SD-WAN, BGP, OSPF, Site-to-Site VPN, SSL VPN, VLAN.</p>
-      <h3>Systems, Virtualization and Governance</h3>
-      <p>Windows Server, Active Directory, Group Policy, DNS, DHCP, VMware vSphere, Hyper-V, Microsoft SCCM, AWS Systems Manager (SSM), Office 365, Exchange Online, ITIL Service Management, SLA Management, Vendor Management.</p>
-    </section>
-
-    <section aria-labelledby="experience">
-      <h2 id="experience">PROFESSIONAL EXPERIENCE</h2>
-      <article>
-        <h3>AWS Cloud Infrastructure Consultant</h3>
-        <p class="role-meta">Infralink System — Chennai, India | March 2025 – Present</p>
-        <ul>
-          <li>Led full-lifecycle migrations of enterprise workloads, including EC2, RDS, S3 and FSx, from on-premises data centers to AWS to improve scalability, resilience and availability.</li>
-          <li>Engineered multi-environment AWS deployments using Terraform and CloudFormation; the resume reports a 60% reduction in manual provisioning errors.</li>
-          <li>Built and maintained CI/CD pipelines using Jenkins, GitHub Actions, Git and Docker, collaborating with engineering teams on Kubernetes microservices deployments.</li>
-          <li>Implemented S3 lifecycle policies, intelligent data tiering, AWS Budgets and Cost Explorer controls; the resume reports 35% annual cloud cost savings.</li>
-          <li>Designed hybrid network topologies using AWS Transit Gateway, Direct Connect and Site-to-Site VPN; applied IAM least-privilege roles, KMS, WAF and Secrets Manager.</li>
-          <li>Implemented compliance auditing and monitoring using AWS Config, CloudTrail, CloudWatch and SNS.</li>
-        </ul>
-      </article>
-
-      <article>
-        <h3>Senior IT Infrastructure and Cloud Operations Lead</h3>
-        <p class="role-meta">Almana &amp; Partners — Doha, Qatar | September 2017 – January 2025</p>
-        <ul>
-          <li>Directed hybrid IT infrastructure and cloud storage operations supporting more than 600 enterprise users across 10 branch locations.</li>
-          <li>Designed hybrid disaster recovery pipelines replicating critical on-premises ERP (Dynamics NAV 2017) and warehouse data to encrypted Amazon S3 buckets.</li>
-          <li>Managed network security across 10 branches, including Sophos Next-Generation Firewalls, VLAN routing, SD-WAN and SSL VPNs.</li>
-          <li>Administered Windows Server infrastructure, including Active Directory, Group Policy, DNS and DHCP, VMware environments and WithSecure Cloud Endpoint protection.</li>
-          <li>Conducted bare-metal recovery drills and maintained SLA compliance; received the Star of the Month award four times.</li>
-        </ul>
-      </article>
-
-      <article>
-        <h3>Senior IT Administrator (Systems and Infrastructure)</h3>
-        <p class="role-meta">Qatar Pharma — Doha, Qatar | July 2015 – August 2017</p>
-        <ul>
-          <li>Integrated on-premises Windows Server storage nodes with Amazon S3 for enterprise data backup and retention.</li>
-          <li>Configured SonicWall Site-to-Site VPN tunnels connecting Qatar headquarters with branch operations in Saudi Arabia.</li>
-          <li>Led a campus-wide fiber-optic network expansion to support low-latency ERP access across manufacturing and administrative facilities.</li>
-          <li>Standardized Active Directory, Group Policy, patch management and IT standard operating procedures for regulatory compliance.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section aria-labelledby="earlier">
-      <h2 id="earlier">EARLIER CAREER HISTORY (1999–2015)</h2>
-      <ul>
-        <li>Systems Administrator | SDJ IT Solutions, Chennai, India | 2013–2015</li>
-        <li>IT Support Engineer (Level 3) | Zone Networks Ltd, London, UK | 2012–2013</li>
-        <li>IT Assistant (UK Internship) | Digital Media Services UK Ltd, London, UK | 2011</li>
-        <li>Network and Systems Administrator | Origin Infosys Pvt Ltd, Chennai, India | 2004–2006</li>
-        <li>Customer Support Engineer | Solaris Computers Pvt Ltd, Chennai, India | 1999–2004</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="education">
-      <h2 id="education">EDUCATION AND PROFESSIONAL DEVELOPMENT</h2>
-      <ul>
-        <li>Post Graduate Diploma in Computing | University of Central Lancashire, Preston, UK | 2008</li>
-        <li>Professional Training: AWS and Azure Solutions Architect | Besant Technologies, Chennai, India | 2021</li>
-      </ul>
-    </section>
-  </main>
+  </div>
 </body>
 </html>
