@@ -3,37 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sivagnanam Kokilan | Senior Multi-Cloud Engineer (AWS & Azure)</title>
+  <title>Sivagnanam Kokilan | Senior Multi-Cloud Engineer (AWS &amp; Azure)</title>
   <style>
-    :root {
-      --primary-navy: #1b365d;
-      --accent-blue: #2b547e;
-      --text-dark: #222222;
-      --text-muted: #555555;
-      --border-light: #d0d7de;
-      --bg-page: #f4f6f9;
-    }
+    /* Styling for the CV layout, action buttons, and responsive design */
+    :root { --primary-navy: #1b365d; --accent-blue: #2b547e; --text-dark: #222222; --text-muted: #555555; --border-light: #d0d7de; --bg-page: #f4f6f9; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Segoe UI", Calibri, Arial, Helvetica, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-dark);
-      line-height: 1.48;
-      font-size: 14.5px;
-      padding: 24px 12px;
-    }
-    .cv-container {
-      max-width: 850px;
-      margin: 0 auto;
-      background: #ffffff;
-      padding: 40px 46px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-      border-radius: 4px;
-    }
+    body { font-family: "Segoe UI", Calibri, Arial, Helvetica, sans-serif; background-color: var(--bg-page); color: var(--text-dark); line-height: 1.48; font-size: 14.5px; padding: 20px 12px; }
+    .action-bar { max-width: 850px; margin: 0 auto 12px auto; display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+    .btn { background: var(--primary-navy); color: #ffffff; border: none; padding: 8px 16px; font-size: 13px; font-weight: 600; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn-outline { background: #ffffff; color: var(--primary-navy); border: 1px solid var(--primary-navy); }
+    .btn:hover { opacity: 0.9; }
+    .cv-container { max-width: 850px; margin: 0 auto; background: #ffffff; padding: 38px 44px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08); border-radius: 4px; }
     header { text-align: center; border-bottom: 2px solid var(--primary-navy); padding-bottom: 14px; margin-bottom: 18px; }
     h1 { font-size: 26px; color: var(--primary-navy); letter-spacing: 0.8px; font-weight: 700; margin-bottom: 4px; }
     .headline { font-size: 15px; font-weight: 700; color: var(--accent-blue); margin-bottom: 6px; }
-    .contact-info { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .contact-info { font-size: 13px; color: var(--text-muted); line-height: 1.55; }
     .contact-info a { color: var(--primary-navy); text-decoration: none; font-weight: 600; }
     section { margin-bottom: 18px; }
     h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.6px; color: var(--primary-navy); border-bottom: 1px solid var(--border-light); padding-bottom: 3px; margin-bottom: 10px; font-weight: 700; }
@@ -44,33 +28,82 @@
     .job-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: 4px; }
     .job-title { font-weight: 700; font-size: 14.5px; color: #111111; }
     .job-date { font-style: italic; font-size: 13px; color: var(--text-muted); }
-    .print-bar { max-width: 850px; margin: 0 auto 12px auto; text-align: right; }
-    .print-btn { background: var(--primary-navy); color: #ffffff; border: none; padding: 8px 16px; font-size: 13px; font-weight: 600; border-radius: 4px; cursor: pointer; }
-    @media print {
-      body { background: #ffffff; padding: 0; }
-      .print-bar { display: none; }
-      .cv-container { box-shadow: none; padding: 15px 20px; max-width: 100%; }
-    }
+    @media print { body { background: #ffffff; padding: 0; } .action-bar { display: none; } .cv-container { box-shadow: none; padding: 14px 18px; max-width: 100%; } }
+    @media (max-width: 600px) { .cv-container { padding: 24px 20px; } h1 { font-size: 21px; } }
   </style>
 </head>
 <body>
-  <div class="print-bar">
-    <button class="print-btn" onclick="window.print()">Download / Print PDF</button>
+  <!-- Action bar with PDF download and print options -->
+  <div class="action-bar">
+    <a class="btn" href="Sivagnanam_Kokilan_MultiCloud_AWS_Azure_CV-v2.pdf" download>Download Official PDF</a>
+    <button class="btn btn-outline" onclick="window.print()">Print / Save as PDF</button>
   </div>
+
   <div class="cv-container">
     <header>
       <h1>SIVAGNANAM KOKILAN</h1>
       <div class="headline">Senior Multi-Cloud Engineer (AWS &amp; Azure) | Cloud &amp; Hybrid Infrastructure Lead</div>
       <div class="contact-info">
-        Phone: +91 9791189038 | Email: <a href="mailto:shivakokilan@gmail.com">shivakokilan@gmail.com</a> |
+        Phone / WhatsApp: +91 9791189038 | Email: <a href="mailto:shivakokilan@gmail.com">shivakokilan@gmail.com</a><br />
         LinkedIn: <a href="https://linkedin.com" target="_blank">https://linkedin.com</a> |
         GitHub: <a href="https://github.com" target="_blank">https://github.com</a><br />
-        Location: Chennai, India (Open to Immediate GCC Relocation)
+        Location: Chennai, India (Open to Immediate GCC Relocation) | Visa Status: Ready to Travel / Immediate Joiner
       </div>
     </header>
+
     <section>
       <h2>Professional Summary</h2>
-      <p>Experienced Senior Multi-Cloud Engineer and Infrastructure Lead specializing in AWS and Microsoft Azure architectures, infrastructure-as-code (Terraform, Bicep), and enterprise cloud migrations.</p>
+      <p>
+        Results-driven Senior Multi-Cloud Engineer and Infrastructure Lead with <strong>23+ years of enterprise IT experience</strong> (including 10 years in Qatar/GCC). Specializes in architecting, migrating, and securing hybrid AWS and Azure environments using IaC (Terraform, CloudFormation, Bicep), CI/CD pipelines, and enterprise networking, driving significant cost reductions and zero-downtime operations.
+      </p>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Core Competencies</h2>
+      <ul>
+        <li><strong>Certifications:</strong> Microsoft Certified: Azure Administrator Associate (AZ-104) <em>(In Progress)</em>, AWS Certified Solutions Architect – Associate (SAA-C03) <em>(In Progress)</em>.</li>
+        <li><strong>AWS &amp; Azure Services:</strong> Control Tower, Landing Zones, EC2, S3, RDS, Virtual Machines, VNet, ExpressRoute, Direct Connect, IAM/Entra ID, and cloud monitoring tools.</li>
+        <li><strong>DevOps &amp; Networking:</strong> Terraform, CloudFormation, Bicep, Jenkins, GitHub Actions, Docker, Kubernetes (EKS/AKS), SD-WAN, and Next-Gen Firewalls.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="job-block">
+        <div class="job-header">
+          <span class="job-title">Multi-Cloud Infrastructure Consultant (AWS &amp; Azure) | InfraLink Systems – Chennai, India</span>
+          <span class="job-date">March 2025 – Present</span>
+        </div>
+        <ul>
+          <li>Spearheaded multi-cloud migrations (AWS/Azure), automated IaC deployments, CI/CD pipelines, FinOps cost savings (35%), and hybrid network security.</li>
+        </ul>
+      </div>
+      <div class="job-block">
+        <div class="job-header">
+          <span class="job-title">Senior IT Infrastructure &amp; Cloud Operations Lead | Almana &amp; Partners – Doha, Qatar</span>
+          <span class="job-date">September 2017 – January 2025</span>
+        </div>
+        <ul>
+          <li>Directed hybrid IT operations for 600+ users across 10 branches, managing disaster recovery, cloud backups, and network security.</li>
+        </ul>
+      </div>
+      <div class="job-block">
+        <div class="job-header">
+          <span class="job-title">Senior IT Administrator | Qatar Pharma – Doha, Qatar</span>
+          <span class="job-date">July 2015 – August 2017</span>
+        </div>
+        <ul>
+          <li>Integrated on-premises storage with AWS S3/Azure Blob, configured VPN tunnels, and expanded campus fiber networks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Earlier Career, Education &amp; Training</h2>
+      <ul>
+        <li><strong>Earlier Roles (1999–2015):</strong> Systems Administrator (SDJ IT Solutions), Level 3 Support (Zone Networks Ltd, UK), Network Administrator (Origin Infosys), Support Engineer (Solaris Computers).</li>
+        <li><strong>Education:</strong> Post Graduate Diploma in Computing (University of Central Lancashire, UK, 2008). Training: AWS &amp; Azure Solutions Architect (Besant Technologies, 2021).</li>
+      </ul>
     </section>
   </div>
 </body>
