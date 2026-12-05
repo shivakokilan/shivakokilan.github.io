@@ -5,4 +5,4 @@
 
 * **Live Interactive CV:** [https://shivakokilan.github.io/](https://shivakokilan.github.io/)
 * **LinkedIn:** [https://linkedin.com/in/sivagnanamk](linkedin.com/in/sivagnanamk)
-* **GitHub Repositories:** [https://github.com/shivakokilan](https://github.com/shivakokilan)
+* **GitHub Repositories:** [https://github.com/shivakokilan](github.com/shivakokilan)
